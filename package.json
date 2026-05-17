@@ -1,0 +1,26 @@
+{
+  "name": "obsidian-time-tracker",
+  "version": "1.0.0",
+  "description": "Time tracking plugin for Obsidian",
+  "main": "main.js",
+  "scripts": {
+    "dev": "node esbuild.config.mjs",
+    "build": "tsc --noEmit && node esbuild.config.mjs production"
+  },
+  "keywords": [
+    "obsidian",
+    "time-tracker"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^18.0.0",
+    "esbuild": "^0.17.0",
+    "obsidian": "latest",
+    "typescript": "^4.9.5"
+  },
+  "dependencies": {
+    "builtin-modules": "^5.0.0",
+    "chart.js": "^4.4.0"
+  }
+}
