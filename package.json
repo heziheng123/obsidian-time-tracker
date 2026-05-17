@@ -1,6 +1,6 @@
 {
   "name": "obsidian-time-tracker",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Time tracking plugin for Obsidian",
   "main": "main.js",
   "scripts": {
