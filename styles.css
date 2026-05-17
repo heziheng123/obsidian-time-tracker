@@ -4654,3 +4654,174 @@
 .tt-dm-error {
     color: #dc3545;
 }
+
+/* ====== 手机端优化 (仅 Obsidian 移动端, 桌面端不受影响) ====== */
+.is-mobile .tt-main-container {
+    padding: 12px;
+}
+
+.is-mobile .tt-action-bar {
+    flex-direction: column;
+    gap: 14px;
+    padding: 16px 20px;
+}
+
+.is-mobile .tt-icon-wrapper {
+    width: 42px;
+    height: 42px;
+}
+
+.is-mobile .tt-main-icon {
+    font-size: 22px;
+}
+
+.is-mobile .tt-title-text {
+    font-size: 22px;
+}
+
+.is-mobile .tt-title-area {
+    justify-content: center;
+}
+
+.is-mobile .tt-record-btn {
+    width: 100%;
+    padding: 14px 0;
+    font-size: 16px;
+    text-align: center;
+}
+
+.is-mobile .tt-controls-row {
+    flex-direction: column;
+    gap: 10px;
+    padding: 12px 14px;
+}
+
+.is-mobile .tt-left-controls,
+.is-mobile .tt-middle-controls,
+.is-mobile .tt-right-controls {
+    width: 100%;
+    justify-content: center;
+}
+
+.is-mobile .tt-range-nav-btn {
+    width: 36px;
+    height: 36px;
+    font-size: 16px;
+}
+
+.is-mobile .tt-range-label {
+    font-size: 13px;
+    min-width: auto;
+    padding: 5px 12px;
+}
+
+.is-mobile .tt-range-type-btn {
+    padding: 6px 14px;
+    font-size: 13px;
+}
+
+.is-mobile .tt-view-btn {
+    padding: 6px 14px;
+    font-size: 13px;
+}
+
+.is-mobile .tt-activity-label {
+    padding: 6px 12px;
+    font-size: 13px;
+}
+
+.is-mobile .tt-tag-pill {
+    padding: 6px 13px;
+    font-size: 13px;
+}
+
+.is-mobile .tt-export-btn {
+    padding: 7px 14px;
+    font-size: 13px;
+}
+
+.is-mobile .tt-tag-select-all-btn,
+.is-mobile .tt-tag-deselect-all-btn {
+    padding: 5px 12px;
+    font-size: 12px;
+}
+
+.is-mobile .tt-chart-container {
+    height: 260px !important;
+    margin-top: 12px;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.04);
+}
+
+.is-mobile .tt-chart-container:hover {
+    transform: none;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.04);
+}
+
+.is-mobile .tt-chart-resize-handle,
+.is-mobile .tt-resize-handle {
+    display: none !important;
+}
+
+.is-mobile .tt-stats-row {
+    flex-direction: column;
+    gap: 10px;
+}
+
+.is-mobile .tt-stats-hero {
+    flex: none;
+    min-height: auto;
+    padding: 16px 18px;
+    border-radius: 12px;
+}
+
+.is-mobile .tt-stats-mini-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 8px;
+}
+
+.is-mobile .tt-goal-progress-bar {
+    height: 8px;
+}
+
+.is-mobile .tt-goal-row {
+    flex-wrap: wrap;
+}
+
+.is-mobile .tt-goal-row-bar-area {
+    order: 3;
+    flex-basis: 100%;
+    min-width: unset;
+    margin-top: 6px;
+}
+
+.is-mobile .tt-button-group {
+    width: 100%;
+    justify-content: center;
+}
+
+.is-mobile .tt-filter-section {
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.is-mobile .tt-filters-container {
+    justify-content: center;
+}
+
+.is-mobile .tt-tag-filters-container {
+    width: 100%;
+}
+
+.is-mobile .tt-tag-filter-section {
+    justify-content: center;
+}
+
+.is-mobile .tt-view-mode-switcher {
+    justify-content: center;
+}
+
+.is-mobile .tt-range-section {
+    flex-wrap: wrap;
+    justify-content: center;
+}
